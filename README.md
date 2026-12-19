@@ -1,11 +1,11 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://res.cloudinary.com/dqy2pxsf0/image/upload/v1777526487/github_readme_gf3hdq.png"/>
+  <img src="assets/banner.png" alt="Md. Shafin Ahmed: field robotics, embedded and IoT systems, sim-to-real" width="100%"/>
 </div>
 
 <!-- Typing animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6EE7B7&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;React+%26+Next.js+Engineer;Node.js+%26+MongoDB+Developer;Competitive+Programmer;Robotics+%26+Mechatronics+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6EE7B7&center=true&vCenter=true&width=600&lines=Robotics+PhD+Applicant+(2027);ROS+2+%C2%B7+Nav2+%C2%B7+Embedded+C%2B%2B;ESP32+%26+IoT+Systems;Robotics+Simulation+%26+Sim-to-Real;Full-Stack+Developer" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -16,13 +16,12 @@
 ```typescript
 const shafin = {
   name: "Md. Shafin Ahmed",
-  title: "Full Stack Web Developer",
-  education: "BSc & MSc — Robotics & Mechatronics Engineering, University of Dhaka",
-  programming: "Self-taught since 2022",
+  focus: "Field robotics · Embedded & IoT systems · Robotics simulation",
+  education: "BSc & MSc, Robotics & Mechatronics Engineering, University of Dhaka",
+  status: "Applying for funded PhD positions starting 2027",
+  question: "How can low-cost robots decide when to trust their sensors?",
+  alsoBuild: "Production full-stack software (Next.js, TypeScript, PostgreSQL)",
   location: "Dhaka, Bangladesh 🇧🇩",
-  availability: "Open to remote opportunities worldwide 🌍",
-  projects: 4,
-  interests: ["Web Development", "Competitive Programming", "Robotics", "Reading Books"],
 };
 ```
 
@@ -34,16 +33,31 @@ const shafin = {
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=6EE7B7)](https://ahmedshafin.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-shafin-ahmed-661a57240)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdshafinahmed)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shafin.rmedu@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShafinRME)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--3351--9893-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-3351-9893)
 
 </div>
 
 <br/>
 
+<!-- Robotics -->
+## 🤖 Robotics & Research Projects
+
+| Project | What it is | Evidence | Links |
+|--------|-------------|------|-------|
+| **Kestrel AMR** | Autonomous warehouse robot on ROS 2 Jazzy + Gazebo: EKF, SLAM/AMCL, Nav2, AprilTag docking, YOLO, mission manager, and my own C++ Nav2 controller | 50/50 random goals over 553 m, median stop error 4.2 cm (simulation, ground truth) | [Project page](https://shafinrme.github.io/kestrel-amr/) · [Code](https://github.com/ShafinRME/kestrel-amr) |
+| **Hybrid solar-tracking robot** (MSc thesis) | ESP32-S3 dual-axis tracker on a mobile solar-electric vehicle, switching between LDR feedback and a clock-and-compass model | 81.86% vs 74.29% power retention under cloud in outdoor trials | Thesis, University of Dhaka |
+| **RoboSim Studio** | Open-source browser robotics & electronics lab with my own circuit solver and ATmega328P co-simulation | Checked against ngspice in CI; >1,370 unit tests | [Live](https://robosim-studio-lemon.vercel.app) · [Code](https://github.com/ShafinRME/robosim-studio) |
+| **AMR Navigation Simulator** | Localisation, mapping, A* planning and pure pursuit written from scratch | 0 collisions; EKF error ≈1.5 cm vs ≈7.7 m odometry-only | [Live](https://amr-nav-sim.vercel.app) · [Code](https://github.com/ShafinRME/amr-nav-sim) |
+| **Mechatronics Drive Lab** | DC motor + PID simulation and ESP32 motor-control firmware | C++ firmware PID matches the simulator within 2.6×10⁻⁵ V | [Live](https://mechatronics-drive-lab.vercel.app) · [Code](https://github.com/ShafinRME/mechatronics-drive-lab) |
+
+**Robotics stack:** ROS 2 (Nav2, robot_localization, slam_toolbox, ros2_control) · Gazebo · C/C++ · Python · ESP32/ESP32-S3 · MATLAB · YOLO/ONNX · Docker
+
+<br/>
+
 <!-- Tech Stack -->
-## 🛠️ Tech Stack
+## 🛠️ Software Stack
 
 **Frontend**
 
@@ -92,7 +106,7 @@ const shafin = {
 <br/>
 
 <!-- Projects -->
-## 🚀 Featured Projects
+## 🌐 Web & Software Projects
 
 | Project | Description | Tech | Links |
 |--------|-------------|------|-------|
